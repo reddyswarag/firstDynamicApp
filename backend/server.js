@@ -1,25 +1,27 @@
-import https from 'node:https'
+// API description:
+//  7 query options:
+// query = "" & query = "" : ex- query = "name"or "education" or "interests" or "strengths" or "strengths" or "weaknesses" or "skills" or"goal"
+
+import http from 'node:http'
 import {fetchData} from './utils/fetchData.js'
 import {jsonResponse} from './utils/jsonResponse.js'
 
-const PORT = process.env.PORT
+const PORT = 8000
 
-const server = https.createServer((req,res)=>{
-    const urlObj = new URL(req.url, `https://${req.headers.host}`)
-    if(urlObj.pathname != '/api'){
-        jsonResponse(res, 404, 'incorrect endpoint :(')
-    }
-    if(req.url.startsWith('/api/details') && req.method ==='GET'){
-        const queryObj = Object.fromEntries(urlObj.searchParams)
-        const result = fetchData(queryObj)
-        if(result){
-            jsonResponse(res, 200, result)
-        }else{
-            jsonResponse(res, 404, 'requested resource not found!')
-        }
+const server = http.createServer(async (req,res)=>{
+    console.log(req.url)
+    const urlObj = await new URL(req.url, `http://${req.headers.host}`)
+    const paramObj =await Object.fromEntries(urlObj.searchParams)
+
+    if(urlObj.pathname === '/api'){
+        const result = await fetchData(paramObj)
+        console.log(urlObj.pathname)
+        console.log(paramObj)
+        jsonResponse(res, 200, result)
     }else{
-        jsonResponse(res, 404, 'incorrect API method used XC')
+        jsonResponse(res, 404, "ENDPOINT NOT FOUND")
     }
     
-
 })
+
+server.listen(PORT)
