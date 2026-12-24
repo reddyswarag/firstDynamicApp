@@ -1,6 +1,6 @@
 // API description:
 //  7 query options:
-// query = "" & query = "" : ex- query = "name"or "education" or "interests" or "strengths" or "strengths" or "weaknesses" or "skills" or"goal"
+// query = "" & query = "" : ex- queryi(1-7) = "name"or "education" or "interests" or "strengths" or "strengths" or "weaknesses" or "skills" or"goal"
 
 import http from 'node:http'
 import {fetchData} from './utils/fetchData.js'
@@ -21,7 +21,7 @@ const server = http.createServer(async (req,res)=>{
         console.log(paramObj)
         jsonResponse(res, 200, result)
     }else{
-        jsonResponse(res, 404, "ENDPOINT NOT FOUND")
+        jsonResponse(res, 404, "From Swarag Reddy: Youve reached the server, endpoints are mentioned in the git repo firstDynamicApp/backend/server.js file")
     }
     
 })
