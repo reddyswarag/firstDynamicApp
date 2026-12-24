@@ -6,7 +6,9 @@ import http from 'node:http'
 import {fetchData} from './utils/fetchData.js'
 import {jsonResponse} from './utils/jsonResponse.js'
 
-const PORT = 8000
+
+//port changed due to the env port that needs to be assigned by render
+const PORT = process.env.PORT
 
 const server = http.createServer(async (req,res)=>{
     console.log(req.url)
