@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "package.json file for backend server",
+  "keywords": [
+    "Fullstack",
+    "Backend",
+    "API",
+    "Javascript",
+    "HTML",
+    "CSS",
+    "nodeJs",
+    "npm",
+    "http"
+  ],
+  "homepage": "https://github.com/reddyswarag/firstDynamicApp#readme",
+  "bugs": {
+    "url": "https://github.com/reddyswarag/firstDynamicApp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reddyswarag/firstDynamicApp.git"
+  },
+  "license": "ISC",
+  "author": "Swarag Reddy Battu",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "console.log('starting server...')",
+    "start": "node server.js"
+  }
+}
