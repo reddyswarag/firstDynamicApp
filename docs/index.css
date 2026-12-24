@@ -1,3 +1,77 @@
 body{
-    background-color:blue;
+    background:darkblue;
+    min-width: 100%;
+    min-height: 100vh;
+    margin:0px;
+}
+
+#title-el{
+    display: block;
+    margin: 100px auto;
+    padding :40px;
+    text-shadow: 7px 7px 65px blue;
+    text-align: center;
+    color:white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-size :50px;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+
+#API-fetch-content{
+    display:flex;
+    width: 800px;
+    margin: 10px auto 10px auto;
+    height: 400px;
+    align-items:center;
+    background-color: lightslategray;
+    background: white;
+    border-radius: 25px;
+    padding: 40px;
+    justify-content: center;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        0 0 40px 15px rgba(255, 255, 255, 0.5),
+        inset 0 0 25px rgba(0, 0, 0, 0.12);
+}
+
+.descriptions{
+    border: 3px solid black;
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        0 0 40px 15px rgba(255, 255, 255, 0.5),
+        inset 0 0 25px rgba(0, 0, 0, 0.12);
+    width: 300px;
+    height: 300px;
+    overflow-wrap: anywhere;
+    padding: 15px;
+    font-size: 20px;
+
+    
+}
+
+
+#edu-div,
+#skills-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 24px;
+    margin: 0px 3px 0px 0px;
+    width: 300px;
+}
+
+.button-el{
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.3),
+        0 0 40px 15px rgba(255, 255, 255, 0.5),
+        inset 0 0 25px rgba(0, 0, 0, 0.12);
+    border: none;
+    padding: 9px;
+    background-color: antiquewhite;
 }

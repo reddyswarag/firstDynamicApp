@@ -2,16 +2,24 @@
 <html lang = 'en'>
     <head>
         <link rel="stylesheet" href = "index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
     <body>
         <h1 id = "title-el"></h1>
-        <div>
-            <p id = "edu-p" class = 'descriptions'></p>
-            <button id = "education-el">Click here to see my Educational Details :)</button>
-        </div>
-        <div>
-            <p id = 'skill-p' class = 'descriptions'></p>
-            <button id = "skills-el">Click here to see my Skills :)</button>
+        <div id = 'API-fetch-content'>
+
+            <div id = 'edu-div'>
+                <p id = "edu-p" class = 'descriptions'></p>
+                <button id = "education-el" class="button-el">Click here to see my Educational Details :)</button>
+            </div>
+
+            <div id = 'skills-div'>
+                <p id = 'skill-p' class = 'descriptions'></p>
+                <button id = "skills-el" class = "button-el">Click here to see my Skills :)</button>
+            </div>
+            
         </div>
         <script type = 'module'src = index.js></script>
     </body>
