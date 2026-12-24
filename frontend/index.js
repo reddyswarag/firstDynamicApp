@@ -1,10 +1,13 @@
-const nameResponse = await fetch('http://192.168.0.86:8000/api?query1=name')
+
+const BASE_URL = 'https://firstdynamicapp.onrender.com'
+
+const nameResponse = await fetch(`${BASE_URL}/api?query1=name`)
 const title = await nameResponse.json()
 const titleEl = document.getElementById('title-el')
 titleEl.textContent = title
 
 async function eduRender(){
-    const eduResponse = await fetch('http://192.168.0.86:8000/api?query2=education')
+    const eduResponse = await fetch(`${BASE_URL}/api?query2=education`)
     const education = await eduResponse.json()
     console.log(education[0])
     const{highSchool, underGrad, masters} = education[0]
@@ -13,7 +16,7 @@ async function eduRender(){
 }
 
 async function skillRender(){
-    const skillsResponse = await fetch('http://192.168.0.86:8000/api?query2=skills')
+    const skillsResponse = await fetch(`${BASE_URL}/api?query2=skills`)
     const skills = await skillsResponse.json()
     skillBox.textContent = skills
     
