@@ -7,8 +7,8 @@ body{
 
 #title-el{
     display: block;
-    margin: 100px auto 30px auto;
-    padding :40px;
+    margin: 40px auto 30px auto;
+    padding :20px;
     text-shadow: 7px 7px 65px blue;
     text-align: center;
     color:white;
