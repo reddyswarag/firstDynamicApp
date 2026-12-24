@@ -1,7 +1,7 @@
 myFirstDynamic Web Application
 
-here's the URL: under Construction...
+here's the URL: https://reddyswarag.github.io/firstDynamicApp/
 
 
 Frontend hosted on GitHub
-Backend on Render
+Backend hosted on Render
