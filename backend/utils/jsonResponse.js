@@ -5,3 +5,5 @@ function jsonResponse(res, statusCode, data){
     res.statusCode= statusCode
     res.end(JSON.stringify(data))
 }
+
+export {jsonResponse}

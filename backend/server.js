@@ -4,11 +4,10 @@ import {jsonResponse} from './utils/jsonResponse.js'
 
 const PORT = process.env.PORT
 
-
 const server = https.createServer((req,res)=>{
     const urlObj = new URL(req.url, `https://${req.headers.host}`)
     if(urlObj.pathname != '/api'){
-        res.end('wrong path selected')
+        jsonResponse(res, 404, 'incorrect endpoint :(')
     }
     if(req.url.startsWith('/api/details') && req.method ==='GET'){
         const queryObj = Object.fromEntries(urlObj.searchParams)
@@ -19,7 +18,7 @@ const server = https.createServer((req,res)=>{
             jsonResponse(res, 404, 'requested resource not found!')
         }
     }else{
-        jsonResponse(res, 404, 'incorrect API used')
+        jsonResponse(res, 404, 'incorrect API method used XC')
     }
     
 
